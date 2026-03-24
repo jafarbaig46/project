@@ -27,3 +27,8 @@ print("no task avaible.")
 def send_notification(message):
 print(f"notificaion:{message}")
 
+<<<<<<< HEAD
+print("login succesfull")
+=======
+print("task added!")
+>>>>>>> feature/task-management
