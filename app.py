@@ -23,3 +23,7 @@ for task in tasks:
 print(f "-{task}")
 else:
 print("no task avaible.")
+
+def send_notification(message):
+print(f"notificaion:{message}")
+
